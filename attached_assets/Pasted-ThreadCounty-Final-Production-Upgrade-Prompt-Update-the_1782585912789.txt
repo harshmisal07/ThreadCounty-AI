@@ -1,0 +1,531 @@
+ThreadCounty – Final Production Upgrade Prompt
+
+Update the entire ThreadCounty project into a real production-ready AI startup platform while preserving the existing UI, color palette, dark theme, responsiveness, animations, glassmorphism effects, spacing, typography, routing, and overall design.
+
+Do not redesign the website.
+
+Only improve functionality, replace demo content, and make everything feel like a real AI SaaS product.
+
+---
+
+OWNER INFORMATION
+
+Replace every fake company owner with the following:
+
+Founder
+Harshwardhan Misal
+
+Role
+Founder & Full Stack Developer
+
+Bio
+
+Engineering student passionate about Artificial Intelligence, Computer Vision, Machine Learning, and Full Stack Development.
+
+Built ThreadCounty to automate textile fabric analysis using AI-powered image recognition and intelligent report generation.
+
+---
+
+CONTACT DETAILS
+
+Replace every placeholder across the entire website.
+
+Email:
+misalharsh07@gmail.com
+
+Phone:
+Available on Request
+
+Location:
+Sangli, Maharashtra, India
+
+Business Hours
+
+Monday – Friday
+9:00 AM – 6:00 PM IST
+
+Saturday
+10:00 AM – 2:00 PM IST
+
+Sunday
+Closed
+
+---
+========================
+SOCIAL LINKS
+========================
+
+LinkedIn:
+https://www.linkedin.com/in/harshwardhanmisal
+
+GitHub:
+https://github.com/harshmisal07
+
+Email:
+mailto:misalharsh07@gmail.com
+
+Replace every fake social link with my actual LinkedIn, GitHub, and Email.
+The footer icons should open these links in a new browser tab.
+
+Footer icons should open the correct pages.
+
+---
+
+ABOUT PAGE
+
+Replace the fake "Meet the Team" section.
+
+Remove
+
+Alex Chen
+
+Priya Sharma
+
+James Wilson
+
+Sara Okonkwo
+
+Replace with
+
+Meet the Founder
+
+One premium professional profile card.
+
+Harshwardhan Misal
+
+Founder & Full Stack Developer
+
+Display a professional avatar using initials HM until a profile photo is uploaded.
+
+Include a short founder description.
+
+---
+
+CONTACT PAGE
+
+Replace every placeholder.
+
+The contact form must be fully functional.
+
+Validate all fields.
+
+Store submissions inside Supabase.
+
+Include
+
+Name
+
+Email
+
+Subject
+
+Message
+
+Timestamp
+
+Status
+
+After successful submission
+
+Show loading animation
+
+Show success toast
+
+Show confirmation message
+
+Clear the form
+
+Prevent spam submissions.
+
+---
+
+FAQ
+
+Replace demo FAQ with realistic questions.
+
+Examples
+
+How does AI fabric analysis work?
+
+Which fabric types are supported?
+
+How accurate is the AI prediction?
+
+Can I upload multiple images?
+
+Can I download PDF reports?
+
+How is my uploaded image protected?
+
+How long are reports stored?
+
+Can I view previous analyses?
+
+---
+
+ADMIN PANEL
+
+Only admin users should access the Admin Dashboard.
+
+Normal users must see
+
+Access Denied
+
+Admin Dashboard should include
+
+Users
+
+Reports
+
+Uploaded Images
+
+Contact Messages
+
+Analytics
+
+Storage Usage
+
+Most Used Fabric Types
+
+Average AI Confidence
+
+Recent Activity
+
+Delete User
+
+Delete Report
+
+Delete Contact Submission
+
+Search
+
+Filters
+
+Pagination
+
+---
+
+GEMINI AI INTEGRATION
+
+Use the Gemini API already configured through
+
+GEMINI_API_KEY
+
+Never generate reports using hardcoded or dummy values.
+
+Use Gemini Vision to analyze uploaded fabric images.
+
+The AI must examine the uploaded image and return
+
+Fabric Type
+
+Thread Density
+
+Warp Count
+
+Weft Count
+
+Pattern
+
+Estimated GSM
+
+Fabric Quality
+
+AI Confidence
+
+Quality Grade
+
+Recommendations
+
+Possible Defects (if any)
+
+Short AI Summary
+
+Handle invalid images gracefully.
+
+---
+
+FABRIC ANALYSIS FLOW
+
+Current behavior is incorrect because reports appear without uploading an image.
+
+Fix this completely.
+
+If no image exists
+
+Show an attractive empty state.
+
+Message
+
+"No fabric image uploaded yet.
+
+Upload a fabric image to begin AI analysis."
+
+Disable
+
+Generate Report
+
+Download PDF
+
+History Save
+
+After upload
+
+Preview Image
+
+Loading Animation
+
+AI Processing Animation
+
+Progress Indicator
+
+Generate Report
+
+Save Report
+
+Enable PDF Download
+
+---
+
+REPORT PAGE
+
+Generate reports only after successful AI analysis.
+
+Include
+
+Uploaded Image
+
+Fabric Type
+
+Pattern
+
+Thread Density
+
+Warp Count
+
+Weft Count
+
+Estimated GSM
+
+Quality Score
+
+AI Confidence
+
+Grade
+
+Recommendations
+
+Analysis Date & Time
+
+Unique Report ID
+
+Download PDF
+
+Share Report
+
+Print Report
+
+---
+
+REPORT HISTORY
+
+Every successful analysis must automatically save.
+
+History should include
+
+Thumbnail
+
+Report ID
+
+Fabric Type
+
+Date
+
+Confidence
+
+Quality Score
+
+Download PDF
+
+Delete
+
+Search
+
+Filters
+
+Sort
+
+Pagination
+
+---
+
+PROFILE PAGE
+
+Display
+
+Harshwardhan Misal
+
+Founder & Full Stack Developer
+
+Email
+
+misalharsh07@gmail.com
+
+Location
+
+Sangli, Maharashtra
+
+Joined Date
+
+Total Analyses
+
+Reports Generated
+
+Dark Mode
+
+Account Settings
+
+Profile Settings
+
+Logout
+
+---
+
+PDF REPORT
+
+Generate a premium professional PDF.
+
+Include
+
+ThreadCounty Logo
+
+Report ID
+
+Date
+
+Uploaded Fabric Image
+
+Complete AI Analysis
+
+Quality Score
+
+Recommendations
+
+Footer
+
+Generated using ThreadCounty AI
+
+Founder:
+Harshwardhan Misal
+
+---
+
+DATABASE
+
+Use Supabase.
+
+Create proper tables for
+
+Users
+
+Reports
+
+Images
+
+Contact Messages
+
+Profiles
+
+Store timestamps.
+
+Enable Row Level Security.
+
+---
+
+PERFORMANCE
+
+Lazy Loading
+
+Code Splitting
+
+Image Optimization
+
+Error Boundaries
+
+Loading Skeletons
+
+Retry Handling
+
+Responsive Tables
+
+Fast Page Loading
+
+---
+
+SECURITY
+
+Secure API calls
+
+Protect Admin Routes
+
+Validate Uploaded Images
+
+Restrict File Types
+
+Prevent SQL Injection
+
+Prevent XSS
+
+Protect Environment Variables
+
+---
+
+ACCESSIBILITY
+
+Keyboard Navigation
+
+ARIA Labels
+
+Proper Form Labels
+
+Accessible Buttons
+
+Responsive Mobile Layout
+
+---
+
+NOTIFICATIONS
+
+Premium Toast Messages
+
+Success
+
+Error
+
+Loading
+
+Delete Confirmation
+
+Analysis Completed
+
+---
+
+FINAL REQUIREMENTS
+
+The project must feel like a real AI startup.
+
+No fake data.
+
+No dummy reports.
+
+No placeholder emails.
+
+No fake addresses.
+
+No fake team members.
+
+No hardcoded AI output.
+
+Every report must be generated only after analyzing the uploaded image using the Gemini Vision API.
+
+Keep the existing premium UI unchanged while making the entire application production-ready, hackathon-ready, scalable, and polished as if it were built and owned by Harshwardhan Misal.

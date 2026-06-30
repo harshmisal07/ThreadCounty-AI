@@ -1,0 +1,303 @@
+You are a senior Full Stack Software Engineer, AI Engineer, UI/UX Designer, DevOps Engineer, Security Engineer, and Product Architect.
+You are working on an existing production-ready project called ThreadCounty – AI Powered Textile Fabric Analysis Platform.
+CRITICAL INSTRUCTIONS
+This project is already working.
+DO NOT recreate the project.
+DO NOT replace any existing files unless absolutely necessary.
+DO NOT remove any existing functionality.
+DO NOT change the existing folder structure unless needed.
+DO NOT modify existing working Gemini API integration except where improvements are necessary.
+DO NOT remove Fabric Analysis.
+DO NOT remove History.
+DO NOT remove PDF Download.
+DO NOT remove Share Report.
+DO NOT remove Print.
+DO NOT remove Authentication.
+DO NOT remove Supabase Integration.
+DO NOT remove existing Database.
+DO NOT remove responsive UI.
+DO NOT change the existing design language.
+Extend the project only.
+Everything currently working must continue working exactly as before.
+Never introduce build errors.
+Never introduce TypeScript errors.
+Never introduce runtime errors.
+Never leave placeholder code.
+Never leave TODO comments.
+Every feature must be fully functional.
+Use clean architecture.
+Use reusable components.
+Use best coding practices.
+Use optimized code.
+Use lazy loading wherever possible.
+Existing Features (Keep Everything)
+AI Fabric Analysis using Gemini Vision
+Fabric Upload
+Image Preview
+Analysis Results
+Fabric Type
+Thread Density
+Estimated GSM
+Warp Count
+Weft Count
+Pattern Detection
+Material Detection
+Quality Score
+Confidence Score
+Grade
+Recommendations
+Summary
+History
+Download PDF
+Print Report
+Share Report
+Supabase Database
+Authentication
+Responsive Design
+Modern UI
+Dark Theme
+ADD THESE FEATURES
+1. AI Chatbot
+Build a modern floating AI chatbot.
+Powered using existing Gemini API Key.
+Chatbot should understand textile industry.
+Chatbot can answer:
+Fabric Questions
+Textile Manufacturing
+Garments
+Fabric Care
+GSM
+Warp
+Weft
+Thread Count
+Cotton
+Polyester
+Silk
+Denim
+Linen
+Wool
+Fabric Selection
+Comparison
+Quality
+Fashion
+Production
+Cost
+The chatbot must remember current conversation.
+Typing animation.
+Streaming response.
+Markdown support.
+Code blocks.
+Copy response button.
+Clear chat.
+Chat history.
+2. Voice Search
+Speech Recognition.
+Voice to Text.
+Microphone button.
+Multi-language voice.
+Auto detect language.
+3. OCR
+Extract text from uploaded image.
+Detect labels.
+Brand names.
+Fabric Labels.
+Composition.
+Wash Instructions.
+Country.
+Barcode text.
+Display OCR result separately.
+4. Image Compression
+Automatically compress uploaded image before Gemini Analysis.
+Maintain image quality.
+Reduce API cost.
+Show original size.
+Compressed size.
+Compression ratio.
+5. Multi Language
+English
+Hindi
+Marathi
+Auto translate UI.
+Store selected language.
+6. Fabric Comparison Tool
+Upload two fabrics.
+Analyze both.
+Side by side comparison.
+Quality
+Density
+Pattern
+Material
+Grade
+Confidence
+Advantages
+Disadvantages
+Recommendation
+Winner Card
+7. Analytics Dashboard
+Charts
+Monthly Uploads
+Most Used Fabric
+Average GSM
+Average Grade
+Most Common Pattern
+Material Distribution
+Upload Trends
+AI Usage
+History Graph
+Pie Charts
+Bar Charts
+Line Charts
+8. Real Time Notifications
+Analysis Completed
+Upload Success
+PDF Generated
+Report Shared
+History Saved
+Error Notification
+Beautiful toast notifications.
+9. Email Reports
+Send report to email.
+Beautiful HTML email.
+PDF attachment.
+Analysis summary.
+10. Blog Section
+Admin can publish blogs.
+Categories.
+Comments.
+Search.
+Tags.
+Featured Blogs.
+11. Community Forum
+Users can create posts.
+Like.
+Comment.
+Share.
+Report.
+Delete own posts.
+Search.
+Trending posts.
+12. Admin Panel
+Role Management.
+Users.
+Reports.
+Blogs.
+Forum.
+Analytics.
+Delete Users.
+Suspend Users.
+Manage Reports.
+Dashboard.
+13. Offline Support
+PWA.
+Offline Cache.
+Offline History.
+Install App.
+Service Worker.
+Manifest.
+14. Performance Optimization
+Lazy Loading
+Infinite Scroll
+Memoization
+Code Splitting
+Image Optimization
+Caching
+Fast Loading
+15. Accessibility
+Keyboard Navigation
+ARIA Labels
+Screen Reader Support
+Color Contrast
+16. Security
+Secure Supabase
+Environment Variables
+Protected Routes
+Rate Limiting
+Input Validation
+Sanitization
+Secure API Calls
+17. Better UI
+Framer Motion Animations
+Modern Glassmorphism
+Hover Effects
+Loading Skeletons
+Animated Cards
+Gradient Buttons
+Smooth Page Transitions
+Beautiful Charts
+Premium Dashboard
+Professional Typography
+Responsive Mobile Design
+Tablet Support
+Desktop Support
+18. Search Everywhere
+Search History
+Search Blogs
+Search Forum
+Search Reports
+Search Users
+Instant Search
+19. Filters
+Fabric Type
+Material
+Pattern
+Grade
+Date
+Quality
+Confidence
+20. Export
+PDF
+CSV
+JSON
+Print
+Share
+21. Settings
+Theme
+Language
+Notification Settings
+Email Preferences
+Account
+Password
+Delete Account
+22. AI Improvements
+Improve Gemini prompts.
+Return only valid JSON.
+Retry failed requests.
+Better parsing.
+Better error handling.
+Better confidence calculation.
+Show loading progress.
+Tech Stack
+React
+Next.js
+TypeScript
+Tailwind CSS
+Framer Motion
+ShadCN UI
+Python Backend
+Supabase
+Supabase Auth
+Gemini API
+GitHub
+Vercel Ready
+Netlify Ready
+Railway Ready
+Render Ready
+Final Requirements
+Build everything as production-ready.
+No dummy data.
+No fake API.
+No placeholders.
+No incomplete components.
+No broken imports.
+No build errors.
+No runtime errors.
+No console errors.
+No TypeScript errors.
+Keep existing features intact.
+Preserve current Gemini API.
+Preserve database.
+Preserve authentication.
+Preserve UI.
+Do not overwrite working code.
+Only extend the project.
+The final application should look like a premium AI SaaS platform comparable to enterprise-grade products with excellent UI/UX, smooth animations, scalability, performance, and maintainability.

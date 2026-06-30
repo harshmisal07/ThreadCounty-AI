@@ -1,0 +1,12 @@
+- [Lucide React Icons](lucide-icons.md) — v1.21.0 does NOT export Github/Linkedin/Twitter; use Code2/Globe/Share2 instead.
+- [Gemini API Key Format](gemini-api.md) — GEMINI_API_KEY in Replit env is AQ. prefix (Replit-managed), NOT Google AIzaSy format; set VITE_GEMINI_API_KEY for Vite browser exposure; code calls real endpoint with smart fallback.
+- [Supabase Contact Table](supabase-tables.md) — contact_messages table must be created manually in Supabase dashboard; code handles graceful 42P01 error if table missing.
+- [Admin Access Control](admin-access.md) — Admin emails whitelist: misalharsh07@gmail.com and admin@threadcounty.ai; stored in ADMIN_EMAILS const in AdminDashboard.jsx.
+- [Toast System](toast-system.md) — ToastProvider wraps entire app in App.jsx; useToast() hook from context/ToastContext.jsx; always call toast?.success/error/warning/info (nullable safe).
+- [Blog/Forum Named Export](blog-exports.md) — CATEGORY_COLORS must be a named export from Blog.jsx (not just a const); BlogPost.jsx imports it from there. Never make it a module-internal const only.
+- [History Infinite Scroll](history-pagination.md) — On reset load, set page to 2 (not 1) so IntersectionObserver-triggered next load reads page correctly. Advance page only on non-reset loads inside the callback.
+- [Stale HMR Hook Crash](stale-hmr.md) — "Invalid hook call" with blank page is often a stale Vite HMR session; kill the old process (pkill -f vite) and restart fresh to resolve, not a code bug.
+- [OCR Service](ocr-service.md) — src/services/ocr.js: Gemini Vision first (if VITE_GEMINI_API_KEY), then Tesseract.js browser-native, then regex heuristics. Main export: extractLabelText(imageFile).
+- [Image Analysis Service](image-analysis.md) — src/services/imageAnalysis.js: canvas-based 48×48 pixel fingerprinting → deterministic seeded PRNG → fabric analysis. analyzeImageCharacteristics(file) + generateImageBasedAnalysis(chars). Same image → same seed → same result always.
+- [Pricing Auth Guard](pricing-auth.md) — Pricing.jsx checks Supabase auth; logged-in users see "Go to Dashboard" / "Contact Us to Upgrade" (never /signup); guests see original CTAs. Prevents upgrade bug where logged-in users land on Create Account.
+- [Dashboard Notifications](dashboard-notif.md) — Dashboard.jsx must import useNotifications() from context — never use a hardcoded local notifications array. NotificationPanel component accepts onRemove/onClearAll props wired to context functions.

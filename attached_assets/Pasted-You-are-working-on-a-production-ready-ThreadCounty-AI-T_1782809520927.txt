@@ -1,0 +1,342 @@
+You are working on a production-ready ThreadCounty AI Textile Platform for a hackathon. Continue working until every task below is fully implemented. Do not stop after partial completion. After finishing one task, automatically continue with the next until all tasks are complete. Do not remove or break any existing functionality. Improve the project while keeping the current UI and architecture.
+
+1. Fabric Compare System (Highest Priority)
+
+Completely redesign the Compare page.
+
+Never use fixed or hardcoded comparison values.
+
+Never always return Fabric B as winner.
+
+Never use static examples like Cotton vs Polyester, 91 vs 77, or predefined fabric properties.
+
+Instead:
+
+When the user uploads Fabric A and Fabric B:
+
+Generate realistic image-specific mock AI analysis for BOTH uploaded images using the same mock AI engine used on the Analyze page.
+
+The generated values should depend on image characteristics such as:
+
+- dominant colors
+- brightness
+- texture roughness
+- edge density
+- contrast
+- pattern complexity
+- detected weave characteristics
+
+If Gemini AI is unavailable, simulate intelligent AI behavior using deterministic image analysis so the same image always generates the same realistic results.
+
+Generate realistic values including:
+
+- Fabric Type
+- Thread Density
+- Warp Count
+- Weft Count
+- GSM
+- Weave Type
+- Durability
+- Comfort
+- Sustainability
+- Breathability
+- Stretchability
+- Moisture Resistance
+- AI Confidence
+- Overall Quality Score
+
+Then compare BOTH generated analyses dynamically.
+
+Winner must be calculated from the generated scores.
+
+Never hardcode the winner.
+
+Replacing either image must regenerate both analyses.
+
+Comparison must always feel realistic and image dependent.
+
+2. Upload Progress
+
+If upload progress bar is missing:
+
+Add animated upload progress.
+
+Show upload percentage.
+
+Show upload completed animation.
+
+3. Email Verification
+
+Even if email verification is mocked:
+
+Create a proper Verify Email page.
+
+Show:
+
+Verification Pending
+
+Verification Successful
+
+Resend Email button
+
+Email Sent animation
+
+Professional UI.
+
+4. Forgot Password
+
+Check whether Forgot Password exists.
+
+If missing:
+
+Create:
+
+Forgot Password page
+
+Reset Password page
+
+Password Updated screen
+
+Integrate with Supabase Auth if available.
+
+Otherwise create complete mock flow.
+
+5. Storage Usage
+
+Dashboard must include:
+
+Animated storage progress bar
+
+Used Storage
+
+Remaining Storage
+
+Percentage
+
+Color changes when usage increases.
+
+6. Activity Timeline
+
+Create real activity timeline.
+
+Every action should automatically create timeline entries:
+
+Signup
+
+Login
+
+Upload
+
+Analysis Completed
+
+Report Download
+
+Profile Updated
+
+Comparison Completed
+
+Password Changed
+
+Newest activity appears first.
+
+Store in Supabase.
+
+7. Notification System (Very Important)
+
+Current notification system is incorrect.
+
+It shows same notifications for every account.
+
+Remove hardcoded notifications.
+
+Create user-specific notifications.
+
+Each user must have their own notification list.
+
+Automatically create notifications for:
+
+Account Created
+
+Welcome
+
+Email Verified
+
+Upload Started
+
+Upload Completed
+
+Analysis Ready
+
+Report Downloaded
+
+Comparison Completed
+
+Password Changed
+
+Subscription Purchased
+
+New Feature Announcement
+
+Unread counter
+
+Mark as Read
+
+Delete Notification
+
+Clear All
+
+Store notifications in Supabase.
+
+Different users must never see each other's notifications.
+
+8. Delete Uploaded Images
+
+Users must be able to delete uploaded images.
+
+Delete from:
+
+Storage
+
+History
+
+Dashboard
+
+Supabase records
+
+Confirmation modal required.
+
+9. History Improvements
+
+History page must support:
+
+Search
+
+Sort
+
+Filter by:
+
+Date
+
+Fabric Type
+
+Quality
+
+Confidence
+
+Delete
+
+Download
+
+Pagination
+
+10. Share Report
+
+Add Share button.
+
+Allow:
+
+Copy Link
+
+Download PDF
+
+Share API (if browser supports)
+
+Otherwise fallback gracefully.
+
+11. Contact Form
+
+Save every message into Supabase.
+
+Fields:
+
+Name
+
+Email
+
+Subject
+
+Message
+
+Timestamp
+
+Admin should view messages.
+
+Show success animation.
+
+12. Admin Analytics
+
+Replace placeholder cards with real charts.
+
+Show:
+
+Total Users
+
+Uploads
+
+Reports
+
+Comparisons
+
+Storage
+
+Daily Activity
+
+Monthly Activity
+
+Most Common Fabric
+
+Subscriptions
+
+Notifications
+
+Recent Users
+
+Recent Uploads
+
+Charts should automatically update from database.
+
+13. Upgrade Page Bug
+
+Currently clicking Upgrade opens Create Account.
+
+Fix this.
+
+If user is logged in:
+
+Upgrade button must open Pricing page.
+
+Guest users may go to Signup.
+
+Logged-in users must never be redirected to Signup.
+
+14. Final Polish
+
+Check every page.
+
+Remove console errors.
+
+Remove duplicate code.
+
+Remove dead code.
+
+Improve responsiveness.
+
+Improve animations.
+
+Improve loading states.
+
+Improve empty states.
+
+Improve error handling.
+
+Do not stop until every task above is fully completed.
+
+After finishing, provide a completion report listing:
+
+Completed Features
+
+Files Modified
+
+Remaining Issues (if any)
+
+Hackathon readiness percentage.

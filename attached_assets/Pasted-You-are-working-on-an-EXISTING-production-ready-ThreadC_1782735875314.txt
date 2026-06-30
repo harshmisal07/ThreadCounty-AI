@@ -1,0 +1,60 @@
+You are working on an EXISTING production-ready ThreadCounty AI Fabric Analysis platform. Do NOT rebuild or replace the existing application. First audit the entire project and understand every existing feature before making changes.
+
+IMPORTANT RULES:
+
+- Do NOT remove, simplify, or break any existing functionality.
+- Preserve the current UI, routing, authentication, database, AI analysis, fabric comparison, dashboard, and all existing pages.
+- Maintain clean architecture and production-quality code.
+- Automatically fix bugs, broken imports, build errors, console errors, warnings, responsiveness issues, accessibility issues, and performance issues whenever found.
+- Continue working until EVERY requested feature is fully implemented, tested, integrated, polished, and working together.
+- Do NOT stop after implementing only a few features.
+- Do NOT ask for confirmation after every feature.
+- Only stop when every task below is completed successfully.
+
+Implement and fully integrate these bonus features:
+
+1. Image Compression before upload.
+2. OCR Integration to extract text from uploaded fabric labels.
+3. Multi-language Support (English, Hindi, Marathi) with language switcher.
+4. Progressive Web App (PWA) with install support and offline caching.
+5. Offline Support using Service Workers.
+6. Real-time Notifications.
+7. Email Notifications for important user actions.
+8. Advanced Analytics Dashboard with charts, trends, usage statistics and insights.
+9. Advanced Fabric Comparison Tool with side-by-side AI comparison, similarity score, recommendations and downloadable report.
+10. Blog Section with categories, search and modern article pages.
+11. Community Forum with discussions, comments, likes and user interaction.
+12. Admin Role Management with permissions and protected admin routes.
+13. Infinite Scroll wherever appropriate.
+14. Lazy Loading for images, pages and heavy components.
+15. Automatic Update Detection that notifies users when a newer version is available and allows one-click refresh.
+16. Performance optimization including code splitting, caching and bundle optimization.
+17. SEO improvements with metadata and structured pages.
+18. Improve accessibility according to modern web standards.
+19. Improve security wherever applicable.
+20. Improve mobile responsiveness across every page.
+
+UI/UX Improvements:
+
+- Make the UI more premium and modern.
+- Improve color palette with professional gradients.
+- Add beautiful glassmorphism where appropriate.
+- Improve typography and spacing.
+- Add smooth animations and page transitions.
+- Add loading skeletons, shimmer effects and elegant loaders.
+- Add hover animations, micro-interactions and button effects.
+- Improve cards, tables, forms and dashboard visuals.
+- Make the website feel like a world-class SaaS product.
+- Keep dark mode polished and consistent.
+
+Quality Requirements:
+
+- Test every feature after implementation.
+- Ensure there are no build errors.
+- Ensure there are no runtime errors.
+- Ensure there are no console errors.
+- Optimize performance.
+- Refactor code wherever necessary.
+- Keep the code clean, modular and maintainable.
+
+Continue implementing, fixing, testing, integrating and polishing until EVERYTHING above is completely finished. Do not stop because of intermediate progress. Only finish after all requested features are fully working together in the application.

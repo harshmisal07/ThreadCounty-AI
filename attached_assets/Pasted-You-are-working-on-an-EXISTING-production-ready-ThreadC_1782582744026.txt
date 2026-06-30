@@ -1,0 +1,217 @@
+You are working on an EXISTING production-ready ThreadCounty full-stack web application. DO NOT create a new project. DO NOT replace or rewrite the existing codebase. DO NOT change the current technology stack, architecture, folder structure, styling approach, routing, authentication flow, database integration, or UI design.
+
+The project already uses the existing stack:
+
+- React + Vite
+- Tailwind CSS
+- React Router
+- Supabase Authentication
+- Supabase Database
+- Existing Upload Module
+- Existing Dashboard
+- Existing Landing Page
+- Existing Login & Signup
+- Existing History
+- Existing AI Analysis (Mock)
+- Existing Modern UI
+
+Your job is ONLY to extend the existing project while preserving all existing functionality.
+
+Rules:
+
+- Never delete existing components.
+- Never replace working code.
+- Never redesign the application.
+- Never remove existing Supabase integration.
+- Keep the same coding style already used throughout the project.
+- Reuse existing components wherever possible.
+- Only add missing features.
+- Keep everything responsive.
+- Keep dark/light mode compatibility.
+- Maintain clean and production-ready code.
+- Fix only bugs related to the new features.
+- Do not introduce breaking changes.
+
+Implement ALL remaining mandatory hackathon requirements below.
+
+=========================
+AUTHENTICATION
+
+Add:
+
+- Forgot Password page
+- Password Reset Flow
+- Email Verification support using Supabase
+- Remember Me option on Login
+
+=========================
+USER DASHBOARD
+
+Add:
+
+- Recent Reports section
+- Storage Usage with real uploaded file size
+- Activity Timeline
+- Notification Panel
+
+=========================
+UPLOAD MODULE
+
+Improve existing upload page by adding:
+
+- Drag & Drop Upload
+- Upload Progress Bar
+- File Size Validation
+- Better error handling
+
+=========================
+AI RESULT PAGE
+
+Extend current mock AI result.
+
+Add:
+
+- Warp Count
+- Weft Count
+- Confidence Score
+- AI Suggestions
+- Share Report Button
+
+Mock values are acceptable.
+
+=========================
+HISTORY PAGE
+
+Keep existing history.
+
+Add:
+
+- Search
+- Filter
+- Download Previous Report
+- Better sorting
+
+=========================
+PRICING PAGE
+
+Create a professional SaaS Pricing page.
+
+Plans:
+
+- Free
+- Student
+- Professional
+- Enterprise
+
+Each card should include:
+
+- Features
+- Price
+- CTA Button
+
+=========================
+ABOUT PAGE
+
+Create:
+
+- Company Story
+- Mission
+- Vision
+- Technology Stack
+- Timeline
+- Team Section
+
+=========================
+CONTACT PAGE
+
+Create:
+
+- Contact Form
+- Email
+- Phone
+- Address
+- Social Links
+- Success Message
+
+=========================
+FAQ PAGE
+
+Professional accordion FAQ including:
+
+- AI Analysis
+- Upload Limits
+- Pricing
+- Accounts
+- Security
+
+=========================
+PROFILE PAGE
+
+Add:
+
+- Update Profile
+- Upload Profile Picture
+- Change Password
+- Delete Account
+- Activity History
+
+=========================
+ADMIN DASHBOARD
+
+Create admin dashboard.
+
+Include:
+
+- Total Users
+- Manage Users
+- Uploaded Images
+- Analytics
+- Platform Statistics
+
+Reuse Supabase wherever possible.
+
+=========================
+BACKEND
+
+Add APIs for:
+
+- Report API
+- Dashboard API
+- Admin API
+- Contact API
+
+Use proper:
+
+- Validation
+- Error Handling
+- Authorization
+- Logging
+
+=========================
+UI/UX
+
+Maintain the existing design language.
+
+Improve:
+
+- Animations
+- Responsive Design
+- Loading States
+- Empty States
+- Error States
+- Mobile Optimization
+- Accessibility
+
+=========================
+IMPORTANT
+
+Do NOT create a new project.
+Do NOT replace existing code.
+Do NOT remove current functionality.
+Do NOT change folder structure.
+Keep the same React + Vite + Tailwind + Supabase architecture already present in the project.
+Modify only the necessary files.
+Reuse existing components wherever possible.
+Keep the code clean, modular and production-ready.
+
+After implementation, provide a summary of every file modified and every feature added.
